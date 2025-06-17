@@ -1,7 +1,7 @@
 # 💫 About Me:
 👋 Hi, I’m **Gunal K**  
-🚀 Aspiring **Software Developer & Tech Enthusiast**  
-🎓 Pursuing **BCA** at **Pinnacle Institute of Management and Science**  
+🚀 Aspiring **Software Engineer & Tech Enthusiast**  
+🎓 Pursued **BCA** at **Pinnacle Institute of Management and Science**  
 💡 Passionate about **Web Development, Data Science, and Competitive Programming**  
 🔧 Actively building **projects**  
 📚 Currently exploring **Machine Learning & Backend Development** 
