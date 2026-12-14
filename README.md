@@ -103,23 +103,6 @@ Developing an ESP32-based security system for motorcycle theft detection and rem
 
 **Tech:** ESP32, C++, Arduino IDE, SIM900A, NEO-6M GPS, Electronics
 
-**Status:** In Progress
-
----
-
-### 🔹 ESP32 DNS Sinkhole
-
-Exploring an ESP32-based DNS filtering solution for network-level ad blocking.
-
-- Exploring DNS filtering mechanisms.
-- Investigating network-level ad blocking.
-- Learning DNS resolution and networking fundamentals.
-- Experimenting with embedded networking applications.
-
-**Tech:** ESP32, DNS, Networking, C/C++
-
-**Status:** Experimental
-
 ---
 
 ## 💼 Professional Experience
@@ -325,10 +308,6 @@ I aim to combine strong engineering fundamentals, analytical thinking, and pract
   ### Contribution Activity
 
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Gunal-k&theme=github-dark&hide_border=true" width="100%" />
-
-  ### GitHub Profile
-
-  [![GitHub](https://img.shields.io/badge/View_My_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Gunal-k)
 
 </div>
 
