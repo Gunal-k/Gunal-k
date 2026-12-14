@@ -290,9 +290,6 @@ I aim to combine strong engineering fundamentals, analytical thinking, and pract
 <a href="mailto:gunalk.work@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" height="28"/>
 </a>
-<a href="https://github.com/Gunal-k">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" height="28"/>
-</a>
 <a href="https://gunalkportfolio.netlify.app/">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=aboutdotme&logoColor=white" height="28"/>
 </a>
